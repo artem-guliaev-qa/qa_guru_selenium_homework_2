@@ -68,7 +68,7 @@ class TestLoginForm:
     @pytest.mark.parametrize("login, password, expected", [
         ("user2", "password1", "Wrong login or password"),
         ("user1", "password2", "Wrong login or password"),
-        # Homework
+        # HOMEWORK
         ("", "123213", "Login is required (minimum 3 characters)"),
         ("user1", "", "Password is required (minimum 6 characters)")
 
