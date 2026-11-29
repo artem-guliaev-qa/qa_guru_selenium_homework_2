@@ -56,7 +56,7 @@ try:
     driver.switch_to.window(original_window)  # Selenium 4
     time.sleep(3)
 
-    # Homework
+    # HOMEWORK
     print("Открываем новую пустую вкладку.")
     driver.switch_to.new_window(WindowTypes.TAB)
     time.sleep(5)

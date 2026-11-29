@@ -34,7 +34,7 @@ try:
     driver.forward()
     time.sleep(4)
 
-    # Homework
+    # HOMEWORK
     print("Переходим на Youtube.")
     driver.get("https://www.youtube.com/")
     time.sleep(5)
